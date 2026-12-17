@@ -1,0 +1,42 @@
+{
+  "D_SERVICE": {
+    "grain": "1 ligne par service",
+    "key": "service_id",
+    "rows": 12
+  },
+  "D_TERRITOIRE": {
+    "grain": "1 ligne par commune",
+    "key": "commune_id",
+    "rows": 100
+  },
+  "D_STRUCTURE": {
+    "grain": "1 ligne par structure",
+    "key": "structure_id",
+    "rows": 50
+  },
+  "F_TRANSACTIONS": {
+    "grain": "1 ligne par transaction conservée",
+    "key": "transaction_id",
+    "rows": 4198
+  },
+  "F_TICKETS": {
+    "grain": "1 ligne par ticket",
+    "key": "ticket_id",
+    "rows": 1450
+  },
+  "F_ENQUETE": {
+    "grain": "1 ligne par réponse",
+    "key": "reponse_id",
+    "rows": 1250
+  },
+  "F_CAMPAGNES": {
+    "grain": "1 ligne par campagne",
+    "key": "campagne_id",
+    "rows": 90
+  },
+  "F_CONNECTIVITE": {
+    "grain": "1 commune et une année mesurée",
+    "key": "commune_id + annee_mesure",
+    "rows": 100
+  }
+}
