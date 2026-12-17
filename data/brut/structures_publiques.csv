@@ -1,0 +1,51 @@
+﻿structure_id;nom_structure;type_structure;commune_id;effectif_total;postes_numeriques;statut;date_mise_service
+STR001;Centre administratif 01;Mairie;COM004;27;6;Opérationnelle;2022-05-01
+STR002;Centre administratif 02;Préfecture;COM007;44;9;Opérationnelle;2023-06-27
+STR003;Centre administratif 03;Préfecture;COM010;30;18;Opérationnelle;2021-01-18
+STR004;Centre administratif 04;Mairie;COM013;12;20;Opérationnelle;2022-08-09
+STR005;Centre administratif 05;Préfecture;COM016;10;21;Opérationnelle;2019-12-16
+STR006;Centre administratif 06;Mairie;COM019;7;20;Partiellement opérationnelle;2019-12-19
+STR007;Centre administratif 07;Direction régionale;COM022;14;4;Opérationnelle;2024-05-15
+STR008;Centre administratif 08;Direction régionale;COM025;41;20;En travaux;2021-09-22
+STR009;Centre administratif 09;Centre de services;COM028;17;2;Opérationnelle;2019-04-22
+STR010;Centre administratif 10;Direction régionale;COM031;24;11;Opérationnelle;2019-04-12
+STR011;Centre administratif 11;Mairie;COM034;18;18;Opérationnelle;2019-12-11
+STR012;Centre administratif 12;Centre de services;COM037;14;16;Opérationnelle;2020-11-22
+STR013;Centre administratif 13;Préfecture;COM040;30;16;Opérationnelle;2023-05-20
+STR014;Centre administratif 14;Mairie;COM043;5;9;Partiellement opérationnelle;2023-04-12
+STR015;Centre administratif 15;Direction régionale;COM046;23;7;Opérationnelle;2022-10-06
+STR016;Centre administratif 16;Préfecture;COM049;22;21;Opérationnelle;2024-11-09
+STR017;Centre administratif 17;Direction régionale;COM052;38;7;Opérationnelle;2019-09-12
+STR018;Centre administratif 18;Préfecture;COM055;26;18;Opérationnelle;2020-07-25
+STR019;Centre administratif 19;Direction régionale;COM058;33;11;Opérationnelle;2024-07-11
+STR020;Centre administratif 20;Direction régionale;COM061;27;13;Opérationnelle;2020-07-01
+STR021;Centre administratif 21;Direction régionale;COM064;4;21;Opérationnelle;2019-06-06
+STR022;Centre administratif 22;Direction régionale;COM067;20;8;Opérationnelle;2020-03-07
+STR023;Centre administratif 23;Mairie;COM070;14;21;Partiellement opérationnelle;2020-12-31
+STR024;Centre administratif 24;Préfecture;COM073;23;20;Opérationnelle;2024-11-19
+STR025;Centre administratif 25;Direction régionale;COM076;42;21;Opérationnelle;2024-07-15
+STR026;Centre administratif 26;Direction régionale;COM079;39;17;Opérationnelle;2024-01-14
+STR027;Centre administratif 27;Centre de services;COM082;24;2;Opérationnelle;2020-10-25
+STR028;Centre administratif 28;Centre de services;COM085;34;21;Opérationnelle;2023-12-15
+STR029;Centre administratif 29;Centre de services;COM088;21;8;Opérationnelle;2023-10-11
+STR030;Centre administratif 30;Direction régionale;COM091;22;12;Partiellement opérationnelle;2023-11-03
+STR031;Centre administratif 31;Centre de services;COM094;5;12;Opérationnelle;2023-07-12
+STR032;Centre administratif 32;Mairie;COM097;41;7;Opérationnelle;2024-11-10
+STR033;Centre administratif 33;Centre de services;COM100;10;9;Opérationnelle;2024-03-13
+STR034;Centre administratif 34;Direction régionale;COM003;28;17;Partiellement opérationnelle;2022-11-25
+STR035;Centre administratif 35;Direction régionale;COM006;4;5;Partiellement opérationnelle;2019-05-13
+STR036;Centre administratif 36;Direction régionale;COM009;43;18;Opérationnelle;2021-07-15
+STR037;Centre administratif 37;Centre de services;COM012;37;14;Partiellement opérationnelle;2019-07-13
+STR038;Centre administratif 38;Préfecture;COM015;42;14;Opérationnelle;2024-09-03
+STR039;Centre administratif 39;Direction régionale;COM018;16;19;Opérationnelle;2022-04-03
+STR040;Centre administratif 40;Mairie;COM021;22;17;Opérationnelle;2024-02-01
+STR041;Centre administratif 41;Préfecture;COM024;37;12;Opérationnelle;2023-10-16
+STR042;Centre administratif 42;Mairie;COM027;26;3;Opérationnelle;2020-12-02
+STR043;Centre administratif 43;Mairie;COM030;31;21;Opérationnelle;2023-09-12
+STR044;Centre administratif 44;Mairie;COM033;38;8;Opérationnelle;2019-12-05
+STR045;Centre administratif 45;Mairie;COM036;16;10;Partiellement opérationnelle;2023-12-25
+STR046;Centre administratif 46;Centre de services;COM039;18;7;Opérationnelle;2019-01-16
+STR047;Centre administratif 47;Direction régionale;COM042;26;13;Opérationnelle;2024-05-30
+STR048;Centre administratif 48;Direction régionale;COM045;20;8;Opérationnelle;2020-09-26
+STR049;Centre administratif 49;Préfecture;COM048;32;10;Opérationnelle;2021-09-28
+STR050;Centre administratif 50;Centre de services;COM051;9;3;Opérationnelle;2024-12-31
