@@ -32,12 +32,11 @@ Si PowerShell bloque l’activation, utiliser directement `.venv\Scripts\python.
 Depuis la racine du projet, exécuter dans cet ordre :
 
 ```powershell
-python scripts/run_analysis.py
 python scripts/create_visuals.py
-python scripts/build_deliverables.py
+
 ```
 
-Le premier script régénère les sorties à partir de `data/brut/`. Les deux autres reconstruisent les figures, la note de synthèse et le PowerPoint. Les fichiers bruts ne sont jamais écrasés.
+Le premier script régénère les sorties à partir de `data/brut/`.
 
 Les notebooks peuvent ensuite être ouverts dans Jupyter. Ils reprennent le fil de l’analyse et montrent les contrôles principaux. Le notebook `02_preparation_modele.ipynb` relance le pipeline complet.
 
@@ -71,7 +70,7 @@ Les filtres de période, région et service s’appliquent aux tables qui possè
 - Les délais de tickets sont recalculés depuis les dates. Le champ source `delai_resolution_heures` ne concorde pas avec son nom et son unité reste à confirmer.
 - Les associations statistiques sont descriptives et ne démontrent pas de causalité.
 
-Voir `docs/note_methodologique.md` et `docs/schema_et_relations.md` pour les détails.
+ 
 
 ## 7. Résultats clés (données du test)
 
