@@ -1,0 +1,91 @@
+﻿campagne_id;date_debut;commune_id;theme;canal_diffusion;budget_fcfa;personnes_touchees;interactions;clics_ou_inscriptions;organisateur
+CMP001;2026-10-25;COM056;Paiement en ligne;Télévision;2351884.0;14916;4817;2684;Collectivité locale
+CMP002;2025-04-28;COM002;Sensibilisation e-services;Télévision;3109982.0;12670;1099;258;Collectivité locale
+CMP003;2025-12-04;COM088;Accompagnement usagers;Radio;3285761.0;8200;2217;1534;Administration partenaire
+CMP004;2025-10-01;COM045;Sécurité numérique;Télévision;2308849.0;8024;1210;132;Administration partenaire
+CMP005;2025-09-05;COM094;Sécurité numérique;SMS;106551.0;4110;833;225;Administration partenaire
+CMP006;2025-06-21;COM100;Paiement en ligne;Radio;1281519.0;13556;2925;363;Collectivité locale
+CMP007;2026-11-20;COM029;Accompagnement usagers;Réseaux sociaux;726824.0;8415;868;502;Prestataire
+CMP008;2025-11-11;COM095;Sécurité numérique;Sensibilisation terrain;1994720.0;17268;5286;2058;Prestataire
+CMP009;2025-02-15;COM068;Paiement en ligne;Télévision;1333818.0;10099;2493;407;Togo AI Lab
+CMP010;2025-10-19;COM012;Sécurité numérique;Sensibilisation terrain;4151968.0;17296;4932;2750;Collectivité locale
+CMP011;2025-01-12;COM078;Sensibilisation e-services;Sensibilisation terrain;3540437.0;7561;386;45;Collectivité locale
+CMP012;2025-09-13;COM086;Sécurité numérique;Sensibilisation terrain;3362566.0;1123;385;81;Prestataire
+CMP013;2025-12-21;COM021;Création de compte;Radio;2212709.0;10791;694;187;Collectivité locale
+CMP014;2025-02-26;COM011;Sécurité numérique;Radio;4133309.0;16895;6163;913;Togo AI Lab
+CMP015;2025-11-28;COM045;Paiement en ligne;Radio;670999.0;16612;5990;1236;Prestataire
+CMP016;2025-01-06;COM098;Paiement en ligne;SMS;;11464;1130;369;Collectivité locale
+CMP017;2025-05-12;COM060;Paiement en ligne;SMS;2749197.0;324;91;53;Prestataire
+CMP018;2025-04-06;COM092;Sécurité numérique;Sensibilisation terrain;3004119.0;8513;1385;226;Togo AI Lab
+CMP019;2025-06-22;COM001;Sécurité numérique;Télévision;;12274;501;308;Togo AI Lab
+CMP020;2026-11-12;COM056;Création de compte;SMS;305585.0;16906;3315;843;Prestataire
+CMP021;2025-06-04;COM023;Paiement en ligne;Sensibilisation terrain;1535490.0;14727;2845;1290;Administration partenaire
+CMP022;2026-01-04;COM030;Paiement en ligne;SMS;526131.0;13646;2210;472;Prestataire
+CMP023;2025-09-24;COM100;Paiement en ligne;Radio;1167612.0;9903;3167;586;Togo AI Lab
+CMP024;2025-07-08;COM001;Accompagnement usagers;SMS;2925333.0;12821;653;311;Togo AI Lab
+CMP025;2025-10-05;COM035;Sensibilisation e-services;Radio;2551651.0;588;145;15;Togo AI Lab
+CMP026;2026-09-29;COM026;Paiement en ligne;Télévision;3800830.0;11066;2970;1099;Administration partenaire
+CMP027;2026-01-14;COM078;Paiement en ligne;Sensibilisation terrain;762977.0;16386;906;441;Collectivité locale
+CMP028;2026-06-03;COM083;Paiement en ligne;SMS;2531007.0;10249;2799;1202;Collectivité locale
+CMP029;2025-07-11;COM085;Paiement en ligne;Réseaux sociaux;1237029.0;16643;4210;872;Collectivité locale
+CMP030;2025-04-21;COM015;Sensibilisation e-services;Sensibilisation terrain;3073129.0;13467;5037;1287;Togo AI Lab
+CMP031;2025-03-07;COM070;Création de compte;SMS;4067778.0;3843;354;204;Collectivité locale
+CMP032;2026-04-02;COM099;Création de compte;SMS;1042872.0;5956;1145;165;Togo AI Lab
+CMP033;2026-04-29;COM019;Accompagnement usagers;Télévision;2434827.0;4295;466;58;Collectivité locale
+CMP034;2025-04-06;COM093;Sensibilisation e-services;Réseaux sociaux;1778129.0;5837;1503;303;Prestataire
+CMP035;2025-05-24;COM059;Sensibilisation e-services;SMS;3256424.0;11852;2213;1426;Administration partenaire
+CMP036;2025-07-14;COM054;Sensibilisation e-services;SMS;1881684.0;7837;911;369;Prestataire
+CMP037;2025-05-02;COM043;Sensibilisation e-services;Télévision;4462983.0;7592;2039;736;Administration partenaire
+CMP038;2025-08-30;COM034;Sécurité numérique;SMS;2581019.0;8096;2443;1558;Prestataire
+CMP039;2025-09-14;COM013;Paiement en ligne;SMS;896072.0;10033;419;280;Collectivité locale
+CMP040;2025-11-11;COM014;Sécurité numérique;Radio;3150807.0;1997;490;232;Prestataire
+CMP041;2026-08-02;COM044;Sécurité numérique;Radio;2998740.0;13483;5011;1267;Prestataire
+CMP042;2025-03-29;COM023;Sécurité numérique;SMS;2402728.0;14081;2841;1672;Administration partenaire
+CMP043;2025-06-17;COM098;Paiement en ligne;Réseaux sociaux;3969797.0;793;124;39;Collectivité locale
+CMP044;2025-10-05;COM024;Paiement en ligne;SMS;3414462.0;12325;1429;776;Prestataire
+CMP045;2025-05-02;COM096;Sensibilisation e-services;Radio;3885495.0;5988;826;183;Togo AI Lab
+CMP046;2026-06-12;COM045;Sensibilisation e-services;Télévision;2175181.0;9953;2268;555;Administration partenaire
+CMP047;2026-09-30;COM061;Sensibilisation e-services;Sensibilisation terrain;2304437.0;6477;2218;1147;Togo AI Lab
+CMP048;2025-07-02;COM036;Création de compte;SMS;1001179.0;11054;3931;955;Prestataire
+CMP049;2025-10-22;COM006;Sensibilisation e-services;Radio;2100608.0;5448;1817;1040;Collectivité locale
+CMP050;2026-03-15;COM016;Sécurité numérique;Radio;101592.0;12435;1603;892;Collectivité locale
+CMP051;2026-01-26;COM086;Sensibilisation e-services;Radio;843328.0;2812;1008;462;Collectivité locale
+CMP052;2026-11-15;COM024;Création de compte;SMS;4016216.0;7550;2503;366;Collectivité locale
+CMP053;2026-06-27;COM012;Sensibilisation e-services;Sensibilisation terrain;898633.0;16790;4947;1083;Administration partenaire
+CMP054;2025-11-25;COM094;Paiement en ligne;SMS;322286.0;2444;743;269;Togo AI Lab
+CMP055;2026-10-13;COM067;Paiement en ligne;Sensibilisation terrain;312467.0;7654;2203;335;Togo AI Lab
+CMP056;2025-03-09;COM007;Sensibilisation e-services;Sensibilisation terrain;394282.0;15079;5390;2061;Administration partenaire
+CMP057;2025-09-26;COM072;Paiement en ligne;Sensibilisation terrain;2777984.0;14279;2267;831;Administration partenaire
+CMP058;2026-01-04;COM031;Sécurité numérique;Télévision;1774677.0;9768;1475;423;Collectivité locale
+CMP059;2025-03-07;COM006;Paiement en ligne;Sensibilisation terrain;2646706.0;10903;1364;757;Prestataire
+CMP060;2025-11-18;COM079;Paiement en ligne;Réseaux sociaux;465105.0;17324;4997;946;Administration partenaire
+CMP061;2025-04-20;COM038;Création de compte;SMS;1670822.0;7602;2775;515;Collectivité locale
+CMP062;2026-09-14;COM084;Paiement en ligne;Sensibilisation terrain;329097.0;13643;1970;828;Administration partenaire
+CMP063;2026-05-26;COM064;Accompagnement usagers;Réseaux sociaux;1923029.0;4439;1168;718;Collectivité locale
+CMP064;2026-03-19;COM020;Accompagnement usagers;Sensibilisation terrain;2961183.0;1775;79;26;Administration partenaire
+CMP065;2025-02-22;COM014;Création de compte;SMS;443532.0;16223;3753;1746;Prestataire
+CMP066;2026-08-30;COM096;Création de compte;Télévision;1052640.0;5359;993;408;Administration partenaire
+CMP067;2025-11-26;COM020;Sécurité numérique;Réseaux sociaux;1713838.0;5523;1247;840;Prestataire
+CMP068;2026-06-14;COM098;Création de compte;Réseaux sociaux;4075607.0;9327;1468;962;Togo AI Lab
+CMP069;2026-10-12;COM087;Sécurité numérique;Télévision;2106127.0;4500;698;123;Prestataire
+CMP070;2025-09-08;COM052;Création de compte;Sensibilisation terrain;1104674.0;14221;4201;557;Collectivité locale
+CMP071;2026-05-12;COM075;Sensibilisation e-services;Radio;;2332;808;198;Collectivité locale
+CMP072;2025-06-12;COM059;Sensibilisation e-services;Télévision;462291.0;16095;4747;2233;Administration partenaire
+CMP073;2025-08-02;COM015;Sensibilisation e-services;Réseaux sociaux;3112834.0;9953;2732;995;Prestataire
+CMP074;2025-10-15;COM072;Sensibilisation e-services;Réseaux sociaux;2097875.0;-100;786;471;Collectivité locale
+CMP075;2026-07-08;COM017;Création de compte;Réseaux sociaux;2219734.0;-100;2388;621;Prestataire
+CMP076;2026-02-09;COM036;Sécurité numérique;Radio;2925252.0;13721;1686;877;Togo AI Lab
+CMP077;2026-04-12;COM004;Sensibilisation e-services;SMS;1550157.0;1120;299;42;Togo AI Lab
+CMP078;2025-08-18;COM075;Création de compte;Réseaux sociaux;2343769.0;10136;3689;479;Administration partenaire
+CMP079;2025-09-22;COM004;Accompagnement usagers;SMS;419760.0;16815;6252;3073;Administration partenaire
+CMP080;2025-08-09;COM038;Création de compte;Radio;4082419.0;-100;3923;2191;Prestataire
+CMP081;2025-11-18;COM046;Accompagnement usagers;Sensibilisation terrain;4435226.0;16237;4877;1914;Collectivité locale
+CMP082;2026-11-27;COM045;Sensibilisation e-services;Réseaux sociaux;2294564.0;17365;4576;1753;Prestataire
+CMP083;2026-02-08;COM080;Création de compte;Télévision;1398959.0;8542;2971;1258;Administration partenaire
+CMP084;2025-06-29;COM047;Sensibilisation e-services;Radio;3978630.0;9831;1676;266;Collectivité locale
+CMP085;2025-11-15;COM031;Sécurité numérique;Radio;4182343.0;13253;2652;1158;Prestataire
+CMP086;2025-09-27;COM074;Création de compte;Sensibilisation terrain;1593144.0;8662;1504;346;Togo AI Lab
+CMP087;2025-08-15;COM091;Création de compte;SMS;1879004.0;13598;3991;1322;Togo AI Lab
+CMP088;2026-02-23;COM052;Sensibilisation e-services;Télévision;909881.0;17032;4448;2315;Togo AI Lab
+CMP089;2025-12-06;COM076;Sécurité numérique;SMS;2874344.0;8560;1752;839;Collectivité locale
+CMP090;2026-06-25;COM074;Création de compte;Radio;1751212.0;6864;1846;1044;Togo AI Lab

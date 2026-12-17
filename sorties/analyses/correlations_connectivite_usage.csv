@@ -1,0 +1,5 @@
+﻿indicateur_connectivite;indicateur_usage;rho_spearman;p_value;communes
+couverture_4g_pct;transactions_pour_1000_hab;0.03126006166081107;0.7599374170034714;98
+couverture_internet_fixe_pct;transactions_pour_1000_hab;0.07866999111755077;0.4365595706257637;100
+debit_median_mbps;transactions_pour_1000_hab;0.1776369296623827;0.08013579979245469;98
+indice_accessibilite_numerique;transactions_pour_1000_hab;0.05657999748075151;0.5760698123807503;100

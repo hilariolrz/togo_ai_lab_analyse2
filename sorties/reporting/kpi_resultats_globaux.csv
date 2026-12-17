@@ -1,0 +1,14 @@
+﻿kpi_id;indicateur;valeur;numerateur;denominateur;unite;periode_perimetre;limite
+K01;Transactions conservées;4198.0;4198.0;1;transactions;Période de soumission observée;Après retrait des copies identiques et des IDs ambigus.
+K02;Usagers distincts observés;2006.0;2006.0;1;usagers;Période complète des transactions;"Un usager peut réaliser plusieurs transactions ; ce n'est pas une population éligible."
+K03;Taux de transactions terminées;65.57884707003335;2753.0;4198;%;Transactions conservées;Ne mesure pas l'adoption de la population totale.
+K04;Taux de rejet;11.67222486898523;490.0;4198;%;Transactions conservées;"Statuts connus ; transactions rejetées rapportées à toutes les transactions."
+K05;Taux d'abandon;6.860409718913768;288.0;4198;%;Transactions conservées;"Statuts connus ; abandons rapportés à toutes les transactions."
+K06;Respect du délai cible;38.209606986899566;1050.0;2748;%;Transactions terminées avec délai positif et cible connue;Exclut les délais manquants/négatifs et les statuts non terminés.
+K07;Part des tickets résolus;62.96551724137931;913.0;1450;%;Tickets ouverts sur la période disponible;"Part rapportée à tous les tickets ; les escalades et attentes restent distinctes."
+K08;Délai médian de clôture des tickets résolus;21.0;21.0;896;jours calendaires;Tickets Résolus avec dates valides et clôture au plus tard à la date de référence;"Médiane des différences de dates ; les 17 tickets Résolus clôturés après le 16/12/2026 sont exclus du calcul à la date de référence."
+K09;Satisfaction moyenne déclarée;3.2373290426387773;4024.0;1243;note / 5;Réponses valides à l'enquête;Échantillon de répondants, non représentatif garanti de tous les usagers.
+K10;Facilité d'utilisation moyenne;3.2755020080321287;4078.0;1245;note / 5;Réponses valides à l'enquête;Échantillon de répondants, note hors échelle neutralisée.
+K11;Interactions pour 100 personnes touchées;23.07187544018167;201468.0;873219;%;Campagnes avec portée positive;Mesure un ratio d'exposition cumulée, pas des personnes uniques.
+K12;Actions pour 100 interactions;35.60376860930645;74257.0;208565;%;Campagnes avec interactions positives;Les clics ou inscriptions sont un proxy d'action, pas une preuve d'usage effectif du service.
+K13;Coût moyen par action mesurée;2548.2057043961736;186992431.0;73382;FCFA/action;Campagnes avec budget connu et actions positives;"N'inclut pas les campagnes au budget manquant ; proxy clics/inscriptions."

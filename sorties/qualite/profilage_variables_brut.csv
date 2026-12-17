@@ -1,0 +1,73 @@
+﻿source;variable;type_source;lignes;valeurs_manquantes;taux_manquants_pct;valeurs_distinctes;exemples_modalites;min;mediane;moyenne;max
+transactions_usagers.csv;transaction_id;texte/identifiant;4218;0;0.0;4200;TX00001 | TX00002 | TX00003 | TX00004 | TX00005;;;;
+transactions_usagers.csv;date_soumission;date;4218;0;0.0;698;2025-01-24 | 2026-05-04 | 2026-01-17 | 2026-10-27 | 2025-06-20;;;;
+transactions_usagers.csv;usager_id;texte/identifiant;4218;0;0.0;2006;USR00245 | USR01685 | USR01676 | USR01213 | USR00950;;;;
+transactions_usagers.csv;service_id;texte/identifiant;4218;0;0.0;12;SVC06 | SVC12 | SVC08 | SVC07 | SVC11;;;;
+transactions_usagers.csv;commune_id;texte/identifiant;4218;30;0.71;100;COM049 | COM080 | COM082 | COM079 | COM039;;;;
+transactions_usagers.csv;structure_id;texte/identifiant;4218;0;0.0;50;STR035 | STR014 | STR034 | STR010 | STR023;;;;
+transactions_usagers.csv;canal;texte/identifiant;4218;0;0.0;5;Guichet assisté | Web | Mobile | USSD | web;;;;
+transactions_usagers.csv;statut_transaction;texte/identifiant;4218;0;0.0;5;En cours | Terminée | Abandonnée | Rejetée | Terminee;;;;
+transactions_usagers.csv;delai_traitement_jours;numérique;4218;352;8.35;23;3.0 | 2.0 | 1.0 | 5.0 | 0.0;-2.0;4.0;4.350750129332644;23.0
+transactions_usagers.csv;montant_paye_fcfa;numérique;4218;0;0.0;7;0 | 5000 | 1000 | 10000 | 1500;0;0.0;583.5704125177809;10000
+transactions_usagers.csv;tentatives_soumission;numérique;4218;0;0.0;6;1 | 2 | 3 | 4 | 5;0;1.0;1.4834044570886675;5
+transactions_usagers.csv;assistance_requise;texte/identifiant;4218;0;0.0;2;Oui | Non;;;;
+catalogue_services_numeriques.csv;service_id;texte/identifiant;12;0;0.0;12;SVC01 | SVC02 | SVC03 | SVC04 | SVC05;;;;
+catalogue_services_numeriques.csv;nom_service;texte/identifiant;12;0;0.0;12;Demande d'acte de naissance | Demande de casier judiciaire | Paiement de taxe locale | Demande de certificat de résidence | Prise de rendez-vous administratif;;;;
+catalogue_services_numeriques.csv;domaine;texte/identifiant;12;0;0.0;8;État civil | Justice | Finances | Administration territoriale | Administration générale;;;;
+catalogue_services_numeriques.csv;type_service;texte/identifiant;12;0;0.0;8;Démarche administrative | Document administratif | Paiement | Rendez-vous | Suivi;;;;
+catalogue_services_numeriques.csv;delai_cible_jours;numérique;12;0;0.0;6;2 | 3 | 1 | 5 | 7;1;2.0;2.6666666666666665;7
+catalogue_services_numeriques.csv;disponible_mobile;texte/identifiant;12;0;0.0;2;Oui | Non;;;;
+catalogue_services_numeriques.csv;date_lancement;date;12;0;0.0;12;2021-06-26 | 2024-07-05 | 2021-08-01 | 2022-05-23 | 2023-04-20;;;;
+catalogue_services_numeriques.csv;niveau_priorite;texte/identifiant;12;0;0.0;3;Élevé | Critique | Standard;;;;
+structures_publiques.csv;structure_id;texte/identifiant;50;0;0.0;50;STR001 | STR002 | STR003 | STR004 | STR005;;;;
+structures_publiques.csv;nom_structure;texte/identifiant;50;0;0.0;50;Centre administratif 01 | Centre administratif 02 | Centre administratif 03 | Centre administratif 04 | Centre administratif 05;;;;
+structures_publiques.csv;type_structure;texte/identifiant;50;0;0.0;4;Mairie | Préfecture | Direction régionale | Centre de services;;;;
+structures_publiques.csv;commune_id;texte/identifiant;50;0;0.0;50;COM004 | COM007 | COM010 | COM013 | COM016;;;;
+structures_publiques.csv;effectif_total;numérique;50;0;0.0;30;27 | 44 | 30 | 12 | 10;4;23.5;24.12;44
+structures_publiques.csv;postes_numeriques;numérique;50;0;0.0;19;6 | 9 | 18 | 20 | 21;2;12.5;12.9;21
+structures_publiques.csv;statut;texte/identifiant;50;0;0.0;3;Opérationnelle | Partiellement opérationnelle | En travaux;;;;
+structures_publiques.csv;date_mise_service;date;50;0;0.0;50;2022-05-01 | 2023-06-27 | 2021-01-18 | 2022-08-09 | 2019-12-16;;;;
+referentiel_territorial.csv;commune_id;texte/identifiant;100;0;0.0;100;COM001 | COM002 | COM003 | COM004 | COM005;;;;
+referentiel_territorial.csv;commune;texte/identifiant;100;0;0.0;100;Golfe-1 | Golfe-2 | Golfe-3 | Lacs-1 | Lacs-2;;;;
+referentiel_territorial.csv;prefecture;texte/identifiant;100;0;0.0;26;Golfe | Lacs | Vo | Yoto | Zio;;;;
+referentiel_territorial.csv;region;texte/identifiant;100;0;0.0;5;Maritime | Plateaux | Centrale | Kara | Savanes;;;;
+referentiel_territorial.csv;population_estimee;numérique;100;0;0.0;100;27696 | 177506 | 170601 | 63356 | 80517;19405;93038.5;100009.57;179368
+referentiel_territorial.csv;taux_urbanisation_pct;numérique;100;0;0.0;93;30.8 | 44.4 | 41.1 | 24.6 | 48.4;8.3;44.85;48.77200000000002;87.4
+referentiel_territorial.csv;distance_lome_km;numérique;100;0;0.0;99;487.0 | 470.3 | 557.4 | 271.7 | 350.6;0.9;349.55;326.434;615.9
+couverture_connectivite.csv;commune_id;texte/identifiant;100;0;0.0;100;COM001 | COM002 | COM003 | COM004 | COM005;;;;
+couverture_connectivite.csv;couverture_4g_pct;numérique;100;2;2.0;93;63.8 | 47.3 | 69.7 | 53.2 | 85.4;14.3;59.5;57.860204081632645;99.0
+couverture_connectivite.csv;couverture_internet_fixe_pct;numérique;100;0;0.0;91;26.7 | 7.3 | 18.9 | 13.1 | 22.8;0.0;16.65;16.433;35.7
+couverture_connectivite.csv;debit_median_mbps;numérique;100;2;2.0;69;9.2 | 3.0 | 2.7 | 3.4 | 7.9;0.2;7.199999999999999;7.023469387755104;14.2
+couverture_connectivite.csv;indice_accessibilite_numerique;numérique;100;0;0.0;98;56.3 | 32.1 | 55.8 | 32.4 | 39.5;0.0;39.15;39.379;80.5
+couverture_connectivite.csv;annee_mesure;numérique;100;0;0.0;3;2024 | 2026 | 2025;2024;2025.0;2024.87;2026
+tickets_assistance.csv;ticket_id;texte/identifiant;1450;0;0.0;1450;TKT00001 | TKT00002 | TKT00003 | TKT00004 | TKT00005;;;;
+tickets_assistance.csv;date_ouverture;date;1450;0;0.0;607;2026-03-03 | 2026-11-01 | 2025-02-01 | 2026-07-31 | 2026-03-28;;;;
+tickets_assistance.csv;date_cloture;date;1450;227;15.66;591;2026-03-15 | 2026-12-05 | 2025-03-05 | 2026-08-17 | 2025-10-27;;;;
+tickets_assistance.csv;commune_id;texte/identifiant;1450;0;0.0;101;COM016 | COM011 | COM035 | COM069 | COM042;;;;
+tickets_assistance.csv;service_id;texte/identifiant;1450;0;0.0;12;SVC08 | SVC01 | SVC06 | SVC02 | SVC12;;;;
+tickets_assistance.csv;categorie_ticket;texte/identifiant;1450;0;0.0;8;Erreur de paiement | Autre | Problème de connexion | Document non généré | Dossier bloqué;;;;
+tickets_assistance.csv;priorite;texte/identifiant;1450;0;0.0;5;Faible | Haute | Critique | Moyenne | Urgente;;;;
+tickets_assistance.csv;statut_ticket;texte/identifiant;1450;0;0.0;4;Résolu | Escaladé | En attente | Fermé sans résolution;;;;
+tickets_assistance.csv;delai_resolution_heures;numérique;1450;227;15.66;502;12.4 | 34.7 | 32.4 | 17.5 | 34.9;-5.0;21.6;25.02256745707277;99.9
+tickets_assistance.csv;canal_reception;texte/identifiant;1450;0;0.0;4;Formulaire web | Email | Guichet | Téléphone;;;;
+tickets_assistance.csv;note_resolution;numérique;1450;421;29.03;5;4.0 | 3.0 | 2.0 | 5.0 | 1.0;1.0;3.0;3.0320699708454812;5.0
+enquete_satisfaction.csv;reponse_id;texte/identifiant;1250;0;0.0;1250;REP00001 | REP00002 | REP00003 | REP00004 | REP00005;;;;
+enquete_satisfaction.csv;date_reponse;date;1250;0;0.0;588;2026-04-14 | 2026-02-26 | 2026-10-14 | 2026-07-10 | 2026-07-03;;;;
+enquete_satisfaction.csv;usager_id;texte/identifiant;1250;0;0.0;985;USR01031 | USR01143 | USR01765 | USR01852 | USR00425;;;;
+enquete_satisfaction.csv;commune_id;texte/identifiant;1250;22;1.76;100;COM067 | COM028 | COM079 | COM078 | COM041;;;;
+enquete_satisfaction.csv;service_id;texte/identifiant;1250;0;0.0;12;SVC08 | SVC02 | SVC04 | SVC07 | SVC12;;;;
+enquete_satisfaction.csv;facilite_utilisation;numérique;1250;0;0.0;6;4 | 3 | 2 | 1 | 5;0;3.0;3.2624;5
+enquete_satisfaction.csv;satisfaction_globale;numérique;1250;0;0.0;6;4 | 3 | 1 | 2 | 5;1;3.0;3.2584;7
+enquete_satisfaction.csv;recommanderait_service;texte/identifiant;1250;0;0.0;4;Oui | Ne sait pas | Non | Incertain;;;;
+enquete_satisfaction.csv;commentaire_court;texte/identifiant;1250;206;16.48;5;Rapide et pratique | Bonne expérience | Interface à améliorer | Difficulté de connexion | Délai trop long;;;;
+enquete_satisfaction.csv;tranche_age;texte/identifiant;1250;0;0.0;5;36-45 | Plus de 60 | 18-25 | 26-35 | 46-60;;;;
+campagnes_sensibilisation.csv;campagne_id;texte/identifiant;90;0;0.0;90;CMP001 | CMP002 | CMP003 | CMP004 | CMP005;;;;
+campagnes_sensibilisation.csv;date_debut;date;90;0;0.0;83;2026-10-25 | 2025-04-28 | 2025-12-04 | 2025-10-01 | 2025-09-05;;;;
+campagnes_sensibilisation.csv;commune_id;texte/identifiant;90;0;0.0;62;COM056 | COM002 | COM088 | COM045 | COM094;;;;
+campagnes_sensibilisation.csv;theme;texte/identifiant;90;0;0.0;5;Paiement en ligne | Sensibilisation e-services | Accompagnement usagers | Sécurité numérique | Création de compte;;;;
+campagnes_sensibilisation.csv;canal_diffusion;texte/identifiant;90;0;0.0;5;Télévision | Radio | SMS | Réseaux sociaux | Sensibilisation terrain;;;;
+campagnes_sensibilisation.csv;budget_fcfa;numérique;90;3;3.33;87;2351884.0 | 3109982.0 | 3285761.0 | 2308849.0 | 106551.0;101592.0;2175181.0;2149338.2873563217;4462983.0
+campagnes_sensibilisation.csv;personnes_touchees;numérique;90;0;0.0;87;14916 | 12670 | 8200 | 8024 | 4110;-100;9953.0;9699.1;17365
+campagnes_sensibilisation.csv;interactions;numérique;90;0;0.0;90;4817 | 1099 | 2217 | 1210 | 833;79;2004.5;2317.3888888888887;6252
+campagnes_sensibilisation.csv;clics_ou_inscriptions;numérique;90;0;0.0;89;2684 | 258 | 1534 | 132 | 225;15;669.5;825.0777777777778;3073
+campagnes_sensibilisation.csv;organisateur;texte/identifiant;90;0;0.0;4;Collectivité locale | Administration partenaire | Prestataire | Togo AI Lab;;;;

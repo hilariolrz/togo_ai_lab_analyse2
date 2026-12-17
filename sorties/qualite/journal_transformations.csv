@@ -1,0 +1,51 @@
+﻿source;etape;variable;operation;lignes_concernees;justification
+transactions;doublons exacts;;suppression des copies strictement identiques;16;Une occurrence est conservée.
+catalogue;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+structures;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+territoires;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+connectivite;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+tickets;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+enquete;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+campagnes;doublons exacts;;suppression des copies strictement identiques;0;Une occurrence est conservée.
+transactions;doublons métier;transaction_id;mise en quarantaine des lignes à clé répétée;4;Pas de choix arbitraire entre lignes de contenu différent.
+catalogue;contrôle des clés;service_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+structures;contrôle des clés;structure_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+territoires;contrôle des clés;commune_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+connectivite;contrôle des clés;commune_id+annee_mesure;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+tickets;contrôle des clés;ticket_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+enquete;contrôle des clés;reponse_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+campagnes;contrôle des clés;campagne_id;clé unique confirmée;0;Aucune répétition après retrait des doublons exacts.
+transactions;conversion numérique;delai_traitement_jours;conversion en numérique;3848;Conversion explicite avant calcul.
+transactions;conversion numérique;montant_paye_fcfa;conversion en numérique;4198;Conversion explicite avant calcul.
+transactions;conversion numérique;tentatives_soumission;conversion en numérique;4198;Conversion explicite avant calcul.
+transactions;conversion de date;date_soumission;parse strict YYYY-MM-DD;4198;Respect du format observé dans le fichier source.
+transactions;harmonisation;canal;harmonisation de modalités documentées;8;Correspondances : {'web': 'Web'}
+transactions;harmonisation;statut_transaction;harmonisation de modalités documentées;5;Correspondances : {'Terminee': 'Terminée'}
+catalogue;conversion numérique;delai_cible_jours;conversion en numérique;12;Conversion explicite avant calcul.
+catalogue;conversion de date;date_lancement;parse strict YYYY-MM-DD;12;Respect du format observé dans le fichier source.
+structures;conversion numérique;effectif_total;conversion en numérique;50;Conversion explicite avant calcul.
+structures;conversion numérique;postes_numeriques;conversion en numérique;50;Conversion explicite avant calcul.
+structures;conversion de date;date_mise_service;parse strict YYYY-MM-DD;50;Respect du format observé dans le fichier source.
+territoires;conversion numérique;population_estimee;conversion en numérique;100;Conversion explicite avant calcul.
+territoires;conversion numérique;taux_urbanisation_pct;conversion en numérique;100;Conversion explicite avant calcul.
+territoires;conversion numérique;distance_lome_km;conversion en numérique;100;Conversion explicite avant calcul.
+connectivite;conversion numérique;couverture_4g_pct;conversion en numérique;98;Conversion explicite avant calcul.
+connectivite;conversion numérique;couverture_internet_fixe_pct;conversion en numérique;100;Conversion explicite avant calcul.
+connectivite;conversion numérique;debit_median_mbps;conversion en numérique;98;Conversion explicite avant calcul.
+connectivite;conversion numérique;indice_accessibilite_numerique;conversion en numérique;100;Conversion explicite avant calcul.
+connectivite;conversion numérique;annee_mesure;conversion en numérique;100;Conversion explicite avant calcul.
+tickets;conversion numérique;delai_resolution_heures;conversion en numérique;1223;Conversion explicite avant calcul.
+tickets;conversion numérique;note_resolution;conversion en numérique;1029;Conversion explicite avant calcul.
+tickets;conversion de date;date_ouverture;parse strict YYYY-MM-DD;1450;Respect du format observé dans le fichier source.
+tickets;conversion de date;date_cloture;parse strict YYYY-MM-DD;1223;Respect du format observé dans le fichier source.
+tickets;harmonisation;categorie_ticket;harmonisation de modalités documentées;10;Correspondances : {'Connexion': 'Problème de connexion'}
+tickets;harmonisation;priorite;harmonisation de modalités documentées;5;Correspondances : {'Urgente': 'Critique'}
+enquete;conversion numérique;facilite_utilisation;conversion en numérique;1250;Conversion explicite avant calcul.
+enquete;conversion numérique;satisfaction_globale;conversion en numérique;1250;Conversion explicite avant calcul.
+enquete;conversion de date;date_reponse;parse strict YYYY-MM-DD;1250;Respect du format observé dans le fichier source.
+enquete;harmonisation;recommanderait_service;harmonisation de modalités documentées;6;Correspondances : {'Incertain': 'Ne sait pas'}
+campagnes;conversion numérique;budget_fcfa;conversion en numérique;87;Conversion explicite avant calcul.
+campagnes;conversion numérique;personnes_touchees;conversion en numérique;90;Conversion explicite avant calcul.
+campagnes;conversion numérique;interactions;conversion en numérique;90;Conversion explicite avant calcul.
+campagnes;conversion numérique;clics_ou_inscriptions;conversion en numérique;90;Conversion explicite avant calcul.
+campagnes;conversion de date;date_debut;parse strict YYYY-MM-DD;90;Respect du format observé dans le fichier source.

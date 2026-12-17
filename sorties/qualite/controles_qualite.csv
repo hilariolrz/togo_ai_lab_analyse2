@@ -1,0 +1,51 @@
+﻿source;controle;nombre_cas;niveau;traitement;commentaire
+transactions;Doublons strictement identiques;16;Faible;"Conservation d'une occurrence ; copies exportées";Les lignes étaient identiques sur toutes les colonnes.
+transactions;Clé métier répétée : transaction_id;4;Élevé;Toutes les lignes portant la clé ambiguë sont mises en quarantaine;Évite de sélectionner arbitrairement une occurrence.
+transactions;Valeur numérique non convertible (delai_traitement_jours);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+transactions;Valeur numérique non convertible (montant_paye_fcfa);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+transactions;Valeur numérique non convertible (tentatives_soumission);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+transactions;Date ISO non reconnue (date_soumission);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+catalogue;Valeur numérique non convertible (delai_cible_jours);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+catalogue;Date ISO non reconnue (date_lancement);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+structures;Valeur numérique non convertible (effectif_total);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+structures;Valeur numérique non convertible (postes_numeriques);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+structures;Date ISO non reconnue (date_mise_service);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+territoires;Valeur numérique non convertible (population_estimee);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+territoires;Valeur numérique non convertible (taux_urbanisation_pct);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+territoires;Valeur numérique non convertible (distance_lome_km);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+connectivite;Valeur numérique non convertible (couverture_4g_pct);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+connectivite;Valeur numérique non convertible (couverture_internet_fixe_pct);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+connectivite;Valeur numérique non convertible (debit_median_mbps);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+connectivite;Valeur numérique non convertible (indice_accessibilite_numerique);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+connectivite;Valeur numérique non convertible (annee_mesure);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+tickets;Valeur numérique non convertible (delai_resolution_heures);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+tickets;Valeur numérique non convertible (note_resolution);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+tickets;Date ISO non reconnue (date_ouverture);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+tickets;Date ISO non reconnue (date_cloture);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+enquete;Valeur numérique non convertible (facilite_utilisation);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+enquete;Valeur numérique non convertible (satisfaction_globale);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+enquete;Date ISO non reconnue (date_reponse);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+campagnes;Valeur numérique non convertible (budget_fcfa);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+campagnes;Valeur numérique non convertible (personnes_touchees);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+campagnes;Valeur numérique non convertible (interactions);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+campagnes;Valeur numérique non convertible (clics_ou_inscriptions);0;Moyen;Valeur laissée manquante dans la copie préparée;Le fichier brut n'est pas modifié.
+campagnes;Date ISO non reconnue (date_debut);0;Moyen;Date mise à NA dans la copie préparée;Format attendu AAAA-MM-JJ.
+transactions;Délai de traitement négatif;4;Élevé;Valeur neutralisée dans le champ *_net;"Valeur impossible pour un délai ; source conservée."
+transactions;Tentatives de soumission nulles ou négatives;3;Moyen;Valeur neutralisée dans le champ *_net;"Une transaction initiée devrait compter au moins une tentative ; vérifier la règle métier."
+transactions;Commune de transaction différente de la commune de la structure;4133;Information;Conservation des deux communes dans deux champs distincts;"Les deux champs peuvent représenter des lieux métier différents ; aucune substitution automatique."
+transactions;Transaction antérieure à la date de lancement du service;14;Moyen;Signalement sans exclusion;La signification exacte de la date de lancement doit être confirmée.
+tickets;Délai déclaré négatif;5;Élevé;Neutralisation dans le champ *_net;L'unité du champ doit être confirmée auprès du producteur.
+tickets;Date de clôture postérieure à la date de référence;22;Élevé;"Signalement ; exclusion du calcul de délai médian à la date de référence";Date de référence : 2026-12-16. Les lignes restent conservées.
+tickets;Date de clôture antérieure à la date d'ouverture;0;Élevé;Durée calendaire neutralisée;Contrôle calculé après interprétation correcte des dates ISO.
+tickets;Date de clôture manquante;227;Information;Conservation sans imputation;Les 227 cas observés sont au statut En attente dans le fichier fourni.
+tickets;Unité de delai_resolution_heures à confirmer;1218;Élevé;"Ne pas exploiter ce champ comme des heures ; privilégier la différence des dates en jours";"Corrélation avec durée calendaire en jours = 1.000 ; ratio médian champ/durée en jours = 1.02. Forte concordance avec des jours plutôt que des heures."
+enquete;Facilité hors échelle 1–5;5;Élevé;Valeur neutralisée dans la colonne *_net;Échelle précisée dans le brief.
+enquete;Satisfaction hors échelle 1–5;7;Élevé;Valeur neutralisée dans la colonne *_net;Échelle précisée dans le brief.
+campagnes;Portée nulle ou négative;3;Élevé;Neutralisation du dénominateur dans personnes_touchees_net;Une portée doit être strictement positive pour calculer des taux.
+structures;Postes numériques supérieurs à l'effectif total;10;Moyen;"Conservation et signalement ; pas de plafonnement automatique";10 structures présentent ce rapport à vérifier avec le producteur.
+connectivite;Couverture 4G manquante;2;Moyen;Valeur laissée manquante;Pas d'imputation territoriale.
+connectivite;Débit médian manquant;2;Moyen;Valeur laissée manquante;Pas d'imputation territoriale.
+transactions;Identifiant de commune sans correspondance;28;Moyen;"Conservation de la ligne ; enrichissement territorial laissé vide";Aucune correspondance n'est inventée.
+tickets;Identifiant de commune sans correspondance;5;Moyen;"Conservation de la ligne ; enrichissement territorial laissé vide";Aucune correspondance n'est inventée.
+enquete;Identifiant de commune sans correspondance;22;Moyen;"Conservation de la ligne ; enrichissement territorial laissé vide";Aucune correspondance n'est inventée.
+campagnes;Identifiant de commune sans correspondance;0;Faible;"Conservation de la ligne ; enrichissement territorial laissé vide";Aucune correspondance n'est inventée.

@@ -1,0 +1,9 @@
+﻿fichier;lignes;colonnes;granularite;cle_candidate;periode;doublons_exacts
+transactions_usagers.csv;4218;12;Une transaction initiée par un usager sur un service;transaction_id;2025-01-01 au 2026-12-01;16
+catalogue_services_numeriques.csv;12;8;Un service numérique référencé;service_id;2021-01-16 au 2025-02-05;0
+structures_publiques.csv;50;8;Une structure publique;structure_id;2019-01-16 au 2024-12-31;0
+referentiel_territorial.csv;100;7;Une commune du référentiel;commune_id;Sans date d'événement;0
+couverture_connectivite.csv;100;6;Une mesure de connectivité pour une commune et une année;commune_id+annee_mesure;Années de mesure 2024 à 2026;0
+tickets_assistance.csv;1450;11;Un ticket d'assistance ouvert;ticket_id;"2025-01-01 au 2026-12-01 ; 2025-01-10 au 2027-01-21";0
+enquete_satisfaction.csv;1250;10;Une réponse à l'enquête de satisfaction;reponse_id;2025-01-01 au 2026-11-30;0
+campagnes_sensibilisation.csv;90;10;Une campagne de sensibilisation;campagne_id;2025-01-06 au 2026-11-27;0

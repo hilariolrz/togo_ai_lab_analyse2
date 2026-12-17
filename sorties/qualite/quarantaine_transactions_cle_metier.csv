@@ -1,0 +1,5 @@
+﻿ligne_source;transaction_id;date_soumission;usager_id;service_id;commune_id;structure_id;canal;statut_transaction;delai_traitement_jours;montant_paye_fcfa;tentatives_soumission;assistance_requise
+848;TX00847;2026-07-12;USR01954;SVC11;;STR016;Guichet assisté;En cours;;1500;3;Oui
+2830;TX02829;2026-01-09;USR00337;SVC08;;STR009;Web;Terminée;5.0;0;1;Non
+4208;TX02829;2026-01-09;USR00337;SVC08;COM058;STR009;Web;Terminée;5.0;0;1;Non
+4219;TX00847;2026-07-12;USR01954;SVC11;COM095;STR016;Guichet assisté;En cours;;1500;3;Oui

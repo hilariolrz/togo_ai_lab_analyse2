@@ -1,0 +1,51 @@
+﻿structure_id;nom_structure;type_structure;commune_id;effectif_total;postes_numeriques;statut;date_mise_service;commune;prefecture;region;ratio_postes_par_agent_pct;part_postes_numeriques_pct
+STR001;Centre administratif 01;Mairie;COM004;27;6;Opérationnelle;2022-05-01;Lacs-1;Lacs;Maritime;22.22222222222222;22.22222222222222
+STR002;Centre administratif 02;Préfecture;COM007;44;9;Opérationnelle;2023-06-27;Lacs-4;Lacs;Maritime;20.454545454545453;20.454545454545453
+STR003;Centre administratif 03;Préfecture;COM010;30;18;Opérationnelle;2021-01-18;Vo-3;Vo;Maritime;60.0;60.0
+STR004;Centre administratif 04;Mairie;COM013;12;20;Opérationnelle;2022-08-09;Yoto-2;Yoto;Maritime;166.66666666666666;166.66666666666666
+STR005;Centre administratif 05;Préfecture;COM016;10;21;Opérationnelle;2019-12-16;Zio-2;Zio;Maritime;210.0;210.0
+STR006;Centre administratif 06;Mairie;COM019;7;20;Partiellement opérationnelle;2019-12-19;Avé-2;Avé;Maritime;285.7142857142857;285.7142857142857
+STR007;Centre administratif 07;Direction régionale;COM022;14;4;Opérationnelle;2024-05-15;Ogou-2;Ogou;Plateaux;28.571428571428573;28.571428571428573
+STR008;Centre administratif 08;Direction régionale;COM025;41;20;En travaux;2021-09-22;Kloto-2;Kloto;Plateaux;48.78048780487805;48.78048780487805
+STR009;Centre administratif 09;Centre de services;COM028;17;2;Opérationnelle;2019-04-22;Kloto-5;Kloto;Plateaux;11.764705882352942;11.764705882352942
+STR010;Centre administratif 10;Direction régionale;COM031;24;11;Opérationnelle;2019-04-12;Kpélé-3;Kpélé;Plateaux;45.833333333333336;45.833333333333336
+STR011;Centre administratif 11;Mairie;COM034;18;18;Opérationnelle;2019-12-11;Amou-3;Amou;Plateaux;100.0;100.0
+STR012;Centre administratif 12;Centre de services;COM037;14;16;Opérationnelle;2020-11-22;Wawa-2;Wawa;Plateaux;114.28571428571429;114.28571428571429
+STR013;Centre administratif 13;Préfecture;COM040;30;16;Opérationnelle;2023-05-20;Wawa-5;Wawa;Plateaux;53.333333333333336;53.333333333333336
+STR014;Centre administratif 14;Mairie;COM043;5;9;Partiellement opérationnelle;2023-04-12;Haho-3;Haho;Plateaux;180.0;180.0
+STR015;Centre administratif 15;Direction régionale;COM046;23;7;Opérationnelle;2022-10-06;Tchaoudjo-3;Tchaoudjo;Centrale;30.434782608695652;30.434782608695652
+STR016;Centre administratif 16;Préfecture;COM049;22;21;Opérationnelle;2024-11-09;Sotouboua-1;Sotouboua;Centrale;95.45454545454545;95.45454545454545
+STR017;Centre administratif 17;Direction régionale;COM052;38;7;Opérationnelle;2019-09-12;Sotouboua-4;Sotouboua;Centrale;18.42105263157895;18.42105263157895
+STR018;Centre administratif 18;Préfecture;COM055;26;18;Opérationnelle;2020-07-25;Tchamba-2;Tchamba;Centrale;69.23076923076923;69.23076923076923
+STR019;Centre administratif 19;Direction régionale;COM058;33;11;Opérationnelle;2024-07-11;Blitta-2;Blitta;Centrale;33.333333333333336;33.333333333333336
+STR020;Centre administratif 20;Direction régionale;COM061;27;13;Opérationnelle;2020-07-01;Kozah-2;Kozah;Kara;48.148148148148145;48.148148148148145
+STR021;Centre administratif 21;Direction régionale;COM064;4;21;Opérationnelle;2019-06-06;Binah-2;Binah;Kara;525.0;525.0
+STR022;Centre administratif 22;Direction régionale;COM067;20;8;Opérationnelle;2020-03-07;Binah-5;Binah;Kara;40.0;40.0
+STR023;Centre administratif 23;Mairie;COM070;14;21;Partiellement opérationnelle;2020-12-31;Dankpen-3;Dankpen;Kara;150.0;150.0
+STR024;Centre administratif 24;Préfecture;COM073;23;20;Opérationnelle;2024-11-19;Bassar-1;Bassar;Kara;86.95652173913044;86.95652173913044
+STR025;Centre administratif 25;Direction régionale;COM076;42;21;Opérationnelle;2024-07-15;Bassar-4;Bassar;Kara;50.0;50.0
+STR026;Centre administratif 26;Direction régionale;COM079;39;17;Opérationnelle;2024-01-14;Assoli-2;Assoli;Kara;43.58974358974359;43.58974358974359
+STR027;Centre administratif 27;Centre de services;COM082;24;2;Opérationnelle;2020-10-25;Assoli-5;Assoli;Kara;8.333333333333334;8.333333333333334
+STR028;Centre administratif 28;Centre de services;COM085;34;21;Opérationnelle;2023-12-15;Tône-3;Tône;Savanes;61.76470588235294;61.76470588235294
+STR029;Centre administratif 29;Centre de services;COM088;21;8;Opérationnelle;2023-10-11;Oti-3;Oti;Savanes;38.095238095238095;38.095238095238095
+STR030;Centre administratif 30;Direction régionale;COM091;22;12;Partiellement opérationnelle;2023-11-03;Kpendjal-1;Kpendjal;Savanes;54.54545454545455;54.54545454545455
+STR031;Centre administratif 31;Centre de services;COM094;5;12;Opérationnelle;2023-07-12;Kpendjal-4;Kpendjal;Savanes;240.0;240.0
+STR032;Centre administratif 32;Mairie;COM097;41;7;Opérationnelle;2024-11-10;Tandjouaré-3;Tandjouaré;Savanes;17.073170731707318;17.073170731707318
+STR033;Centre administratif 33;Centre de services;COM100;10;9;Opérationnelle;2024-03-13;Cinkassé-3;Cinkassé;Savanes;90.0;90.0
+STR034;Centre administratif 34;Direction régionale;COM003;28;17;Partiellement opérationnelle;2022-11-25;Golfe-3;Golfe;Maritime;60.714285714285715;60.714285714285715
+STR035;Centre administratif 35;Direction régionale;COM006;4;5;Partiellement opérationnelle;2019-05-13;Lacs-3;Lacs;Maritime;125.0;125.0
+STR036;Centre administratif 36;Direction régionale;COM009;43;18;Opérationnelle;2021-07-15;Vo-2;Vo;Maritime;41.86046511627907;41.86046511627907
+STR037;Centre administratif 37;Centre de services;COM012;37;14;Partiellement opérationnelle;2019-07-13;Yoto-1;Yoto;Maritime;37.83783783783784;37.83783783783784
+STR038;Centre administratif 38;Préfecture;COM015;42;14;Opérationnelle;2024-09-03;Zio-1;Zio;Maritime;33.333333333333336;33.333333333333336
+STR039;Centre administratif 39;Direction régionale;COM018;16;19;Opérationnelle;2022-04-03;Avé-1;Avé;Maritime;118.75;118.75
+STR040;Centre administratif 40;Mairie;COM021;22;17;Opérationnelle;2024-02-01;Ogou-1;Ogou;Plateaux;77.27272727272727;77.27272727272727
+STR041;Centre administratif 41;Préfecture;COM024;37;12;Opérationnelle;2023-10-16;Kloto-1;Kloto;Plateaux;32.432432432432435;32.432432432432435
+STR042;Centre administratif 42;Mairie;COM027;26;3;Opérationnelle;2020-12-02;Kloto-4;Kloto;Plateaux;11.538461538461538;11.538461538461538
+STR043;Centre administratif 43;Mairie;COM030;31;21;Opérationnelle;2023-09-12;Kpélé-2;Kpélé;Plateaux;67.74193548387096;67.74193548387096
+STR044;Centre administratif 44;Mairie;COM033;38;8;Opérationnelle;2019-12-05;Amou-2;Amou;Plateaux;21.05263157894737;21.05263157894737
+STR045;Centre administratif 45;Mairie;COM036;16;10;Partiellement opérationnelle;2023-12-25;Wawa-1;Wawa;Plateaux;62.5;62.5
+STR046;Centre administratif 46;Centre de services;COM039;18;7;Opérationnelle;2019-01-16;Wawa-4;Wawa;Plateaux;38.888888888888886;38.888888888888886
+STR047;Centre administratif 47;Direction régionale;COM042;26;13;Opérationnelle;2024-05-30;Haho-2;Haho;Plateaux;50.0;50.0
+STR048;Centre administratif 48;Direction régionale;COM045;20;8;Opérationnelle;2020-09-26;Tchaoudjo-2;Tchaoudjo;Centrale;40.0;40.0
+STR049;Centre administratif 49;Préfecture;COM048;32;10;Opérationnelle;2021-09-28;Tchaoudjo-5;Tchaoudjo;Centrale;31.25;31.25
+STR050;Centre administratif 50;Centre de services;COM051;9;3;Opérationnelle;2024-12-31;Sotouboua-3;Sotouboua;Centrale;33.333333333333336;33.333333333333336
